@@ -2,4 +2,6 @@
 # Gawr Gura
 Gawr Gura is an English Virtual YouTuber associated with hololive, as part of its English (EN) branch first generation of Vtubers alongside Ninomae Ina'nis, Takanashi Kiara, Watson Amelia and Mori Calliope. 
 
+[Video de presentacion](https://www.youtube.com/watch?v=dBK0gKW61NU)
+
 
