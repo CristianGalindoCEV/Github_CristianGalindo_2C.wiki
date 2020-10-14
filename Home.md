@@ -2,4 +2,5 @@
 
 # Wiki para hololive english
 
- [Gawr Gura](Gawr Gura)
+* [Gawr Gura](https://github.com/CristianGalindoCEV/Github_CristianGalindo_2C/wiki/Gawr-Gura)
+
