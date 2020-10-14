@@ -2,4 +2,4 @@
 
 # Wiki para hololive english
 
-* [Gawr Gura](Gawr Gura)
+ [Gawr Gura](Gawr Gura)
